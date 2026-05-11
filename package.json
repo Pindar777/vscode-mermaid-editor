@@ -300,7 +300,7 @@
     "@fortawesome/fontawesome-free": "5.15.4",
     "cross-fetch": "^4.0.0",
     "lodash": ">=4.17.21",
-    "mermaid": "^10.3.0",
+    "mermaid": "^10.9.6",
     "redux": "^4.0.5"
   },
   "resolutions": {
